@@ -24,6 +24,25 @@ const dataSpacePaperUrl = 'https://arxiv.org/abs/2608.03451'
 
 export const leaderboardMethods: LeaderboardMethod[] = [
   {
+    id: 'yjdy-eviweave-terra-20261202',
+    method: 'EviWeave',
+    backbone: 'GPT-6.1-Terra',
+    organization: 'Independent Researcher',
+    description:
+      'EviWeave with GPT-6.1-Terra. The displayed cost is the submitted base estimate and excludes long-context surcharges and unknown usage from a timed-out attempt.',
+    accuracy: 89.02,
+    correct: 365,
+    costPerTask: 31.1443176 / 410,
+    paperUrl: null,
+    codeUrl: null,
+    evaluated: '2026-12-03',
+    published: '2026-12-04',
+    snapshot: 'gpt-6.1-terra · requested model alias · high effort',
+    benchmarkVersion: 'DataSpace · 410 tasks',
+    accent: '#6b9dc2',
+    openWeight: false,
+  },
+  {
     id: 'jin-zhang-antigravity-codex-heterogeneous-v5',
     method: 'Antigravity + Codex Heterogeneous Verification',
     backbone: 'GPT-6.1-Terra & Gemini 4 Neon',
