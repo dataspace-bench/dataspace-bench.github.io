@@ -24,6 +24,26 @@ const dataSpacePaperUrl = 'https://arxiv.org/abs/2608.03451'
 
 export const leaderboardMethods: LeaderboardMethod[] = [
   {
+    id: 'dipeak-askrui-shanhe-20',
+    method: 'AskRUI',
+    backbone: 'ShanHe 2.0',
+    organization: 'DiPEAK',
+    description:
+      'Autonomous data agent using a predefined multi-run self-verification workflow. Cost uses the submitter’s stated model pricing.',
+    accuracy: 91.22,
+    correct: 374,
+    costPerTask: 37.61986173 / 410,
+    paperUrl: null,
+    codeUrl: null,
+    websiteUrl: 'https://www.dipeak.com/',
+    evaluated: '2026-12-06',
+    published: '2026-12-07',
+    snapshot: 'ShanHe 2.0',
+    benchmarkVersion: 'DataSpace · 410 tasks',
+    accent: '#55b8e8',
+    openWeight: false,
+  },
+  {
     id: 'yjdy-eviweave-terra-20261202',
     method: 'EviWeave',
     backbone: 'GPT-6.1-Terra',
