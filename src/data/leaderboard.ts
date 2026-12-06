@@ -24,6 +24,25 @@ const dataSpacePaperUrl = 'https://arxiv.org/abs/2608.03451'
 
 export const leaderboardMethods: LeaderboardMethod[] = [
   {
+    id: 'jin-zhang-codex-invariant-verified-terra',
+    method: 'Codex Invariant-Verified Harness',
+    backbone: 'GPT-6.1-Terra',
+    organization: 'Independent Researcher',
+    description:
+      'Codex harness with predefined invariant checks and a conditional second model pass. Cost is calculated from recorded usage at standard API prices.',
+    accuracy: 89.51,
+    correct: 367,
+    costPerTask: 76.8543766 / 410,
+    paperUrl: null,
+    codeUrl: null,
+    evaluated: '2026-12-06',
+    published: '2026-12-07',
+    snapshot: 'gpt-6.1-terra · requested model alias · high effort',
+    benchmarkVersion: 'DataSpace · 410 tasks',
+    accent: '#8b7cf6',
+    openWeight: false,
+  },
+  {
     id: 'dipeak-askrui-shanhe-20',
     method: 'AskRUI',
     backbone: 'ShanHe 2.0',
