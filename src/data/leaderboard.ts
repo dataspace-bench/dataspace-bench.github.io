@@ -24,6 +24,25 @@ const dataSpacePaperUrl = 'https://arxiv.org/abs/2608.03451'
 
 export const leaderboardMethods: LeaderboardMethod[] = [
   {
+    id: 'yjdy-eviweave-terra-unified-20261204',
+    method: 'EviWeave Terra Unified',
+    backbone: 'GPT-6.1-Terra',
+    organization: 'Independent Researcher',
+    description:
+      'EviWeave with unified data preprocessing and offline candidate selection. The displayed base cost estimate excludes long-context surcharges and unknown usage from a timed-out attempt.',
+    accuracy: 89.02,
+    correct: 365,
+    costPerTask: 31.724 / 410,
+    paperUrl: null,
+    codeUrl: null,
+    evaluated: '2026-12-06',
+    published: '2026-12-07',
+    snapshot: 'gpt-6.1-terra · requested model alias',
+    benchmarkVersion: 'DataSpace · 410 tasks',
+    accent: '#6b9dc2',
+    openWeight: false,
+  },
+  {
     id: 'jin-zhang-codex-invariant-verified-terra',
     method: 'Codex Invariant-Verified Harness',
     backbone: 'GPT-6.1-Terra',
