@@ -24,6 +24,25 @@ const dataSpacePaperUrl = 'https://arxiv.org/abs/2608.03451'
 
 export const leaderboardMethods: LeaderboardMethod[] = [
   {
+    id: 'jin-zhang-antigravity-neon-evolving',
+    method: 'Antigravity + Neon + Evolving',
+    backbone: 'Gemini 4 Neon',
+    organization: 'Independent Researcher',
+    description:
+      'Antigravity with an evolved solver and blind-order model adjudication. Cost uses recorded usage at standard API prices.',
+    accuracy: 91.46,
+    correct: 375,
+    costPerTask: 635.1663756 / 410,
+    paperUrl: null,
+    codeUrl: null,
+    evaluated: '2026-12-09',
+    published: '2026-12-09',
+    snapshot: 'gemini-4-neon-high · Antigravity IDE',
+    benchmarkVersion: 'DataSpace · 410 tasks',
+    accent: '#8b7cf6',
+    openWeight: false,
+  },
+  {
     id: 'yjdy-eviweave-terra-unified-20261204',
     method: 'EviWeave Terra Unified',
     backbone: 'GPT-6.1-Terra',
