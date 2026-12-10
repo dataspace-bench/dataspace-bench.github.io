@@ -24,6 +24,25 @@ const dataSpacePaperUrl = 'https://arxiv.org/abs/2608.03451'
 
 export const leaderboardMethods: LeaderboardMethod[] = [
   {
+    id: 'jin-zhang-antigravity-neon-self-learning',
+    method: 'Antigravity + Neon + Self Learning',
+    backbone: 'Gemini 4 Neon',
+    organization: 'Independent Researcher',
+    description:
+      'Antigravity with routed self-learning passes and blind adjudication. Cost uses recorded usage at standard API prices.',
+    accuracy: 91.46,
+    correct: 375,
+    costPerTask: 501.06340095 / 410,
+    paperUrl: null,
+    codeUrl: null,
+    evaluated: '2026-12-10',
+    published: '2026-12-11',
+    snapshot: 'gemini-4-neon-high · Antigravity IDE',
+    benchmarkVersion: 'DataSpace · 410 tasks',
+    accent: '#8b7cf6',
+    openWeight: false,
+  },
+  {
     id: 'jin-zhang-antigravity-neon-evolving',
     method: 'Antigravity + Neon + Evolving',
     backbone: 'Gemini 4 Neon',
